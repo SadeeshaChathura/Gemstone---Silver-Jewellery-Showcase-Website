@@ -1,0 +1,65 @@
+CRITICAL - 2025-01-29 13:38:30 --> Undefined variable $testimoniallist
+in APPPATH\Views\home.php on line 482.
+ 1 APPPATH\Views\home.php(482): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testimoniallist', 'C:\\xampp\\htdocs\\academic_site\\app\\Views\\home.php', 482)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\academic_site\\app\\Views\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('home', [], true)
+ 5 APPPATH\Controllers\Home.php(21): view('home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-01-29 13:38:31 --> Undefined variable $testimoniallist
+in APPPATH\Views\home.php on line 482.
+ 1 APPPATH\Views\home.php(482): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testimoniallist', 'C:\\xampp\\htdocs\\academic_site\\app\\Views\\home.php', 482)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\academic_site\\app\\Views\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('home', [], true)
+ 5 APPPATH\Controllers\Home.php(21): view('home', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-01-29 13:44:49 --> mysqli_sql_exception: No database selected in C:\xampp\htdocs\calcitex_web\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\calcitex_web\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\calcitex_web\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\calcitex_web\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\calcitex_web\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\calcitex_web\app\Models\Homemodel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\calcitex_web\app\Controllers\Home.php(17): App\Models\Homemodel->getbannerlist()
+#6 C:\xampp\htdocs\calcitex_web\system\CodeIgniter.php(915): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\calcitex_web\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\calcitex_web\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\calcitex_web\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2025-01-29 13:44:49 --> No database selected
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbl_slideshow`
+WHERE `status` = :status:', [...], false)
+ 2 APPPATH\Models\Homemodel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Home.php(17): App\Models\Homemodel->getbannerlist()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-01-29 13:53:08 --> Undefined variable $result
+in APPPATH\Controllers\Home.php on line 12.
+ 1 APPPATH\Controllers\Home.php(12): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $result', 'C:\\xampp\\htdocs\\calcitex_web\\app\\Controllers\\Home.php', 12)
+ 2 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 3 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-01-29 14:10:01 --> Undefined variable $currentURL
+in APPPATH\Views\Include\topnavbar.php on line 12.
+ 1 APPPATH\Views\Include\topnavbar.php(12): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $currentURL', 'C:\\xampp\\htdocs\\calcitex_web\\app\\Views\\Include\\topnavbar.php', 12)
+ 2 APPPATH\Views\home.php(2): include('C:\\xampp\\htdocs\\calcitex_web\\app\\Views\\Include\\topnavbar.php')
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\calcitex_web\\app\\Views\\home.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('home', [], true)
+ 6 APPPATH\Controllers\Home.php(12): view('home')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

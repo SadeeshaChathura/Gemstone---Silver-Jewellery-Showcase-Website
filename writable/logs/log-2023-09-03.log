@@ -1,0 +1,672 @@
+CRITICAL - 2023-09-03 05:52:12 --> Undefined variable $_SESSION
+in APPPATH\Views\Include\topnavbar.php on line 28.
+ 1 APPPATH\Views\Include\topnavbar.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $_SESSION', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\Include\\topnavbar.php', 28)
+ 2 APPPATH\Views\dashboard.php(3): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\Include\\topnavbar.php')
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('dashboard', [], true)
+ 6 APPPATH\Controllers\Home.php(15): view('dashboard')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 05:52:21 --> Undefined variable $_SESSION
+in APPPATH\Views\Include\topnavbar.php on line 28.
+ 1 APPPATH\Views\Include\topnavbar.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $_SESSION', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\Include\\topnavbar.php', 28)
+ 2 APPPATH\Views\dashboard.php(3): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\Include\\topnavbar.php')
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('dashboard', [], true)
+ 6 APPPATH\Controllers\Home.php(15): view('dashboard')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 05:53:49 --> Undefined property: CodeIgniter\View\View::$router
+in APPPATH\Views\Include\menubar.php on line 2.
+ 1 APPPATH\Views\Include\menubar.php(2): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$router', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\Include\\menubar.php', 2)
+ 2 APPPATH\Views\dashboard.php(4): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\Include\\menubar.php')
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('dashboard', [], true)
+ 6 APPPATH\Controllers\Home.php(15): view('dashboard')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 05:59:24 --> include(include/footerscripts.php): Failed to open stream: No such file or directory
+in APPPATH\Views\dashboard.php on line 103.
+ 1 APPPATH\Views\dashboard.php(103): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(include/footerscripts.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\dashboard.php', 103)
+ 2 APPPATH\Views\dashboard.php(103): include()
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('dashboard', [], true)
+ 6 APPPATH\Controllers\Home.php(15): view('dashboard')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 05:59:26 --> include(include/footerscripts.php): Failed to open stream: No such file or directory
+in APPPATH\Views\dashboard.php on line 103.
+ 1 APPPATH\Views\dashboard.php(103): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(include/footerscripts.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\dashboard.php', 103)
+ 2 APPPATH\Views\dashboard.php(103): include()
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('dashboard', [], true)
+ 6 APPPATH\Controllers\Home.php(15): view('dashboard')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 06:23:41 --> include(include/footerscripts.php): Failed to open stream: No such file or directory
+in APPPATH\Views\usertype.php on line 72.
+ 1 APPPATH\Views\usertype.php(72): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(include/footerscripts.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\usertype.php', 72)
+ 2 APPPATH\Views\usertype.php(72): include()
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\usertype.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('usertype', [], true)
+ 6 APPPATH\Controllers\User.php(16): view('usertype')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->usertype()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 06:25:09 --> include(include/footerscripts.php): Failed to open stream: No such file or directory
+in APPPATH\Views\usertype.php on line 72.
+ 1 APPPATH\Views\usertype.php(72): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(include/footerscripts.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\usertype.php', 72)
+ 2 APPPATH\Views\usertype.php(72): include()
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\usertype.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('usertype', [], true)
+ 6 APPPATH\Controllers\User.php(15): view('usertype')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->usertype()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 06:56:13 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(15): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(27): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 06:56:24 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(15): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(27): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 06:59:39 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(14): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(26): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:01:07 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(14): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(27): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:01:18 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(14): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(27): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:01:54 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(14): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(34): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:03:52 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(14): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(34): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:18:01 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(14): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(34): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:18:26 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(14): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(34): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:18:43 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(14): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(34): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:42:56 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(14): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(27): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:45:28 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(14): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(27): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:47:49 --> You have not selected a database type to connect to.
+in SYSTEMPATH\Database\Database.php on line 52.
+ 1 SYSTEMPATH\Database\Config.php(81): CodeIgniter\Database\Database->load([...], 'default')
+ 2 SYSTEMPATH\Model.php(151): CodeIgniter\Database\Config::connect('default')
+ 3 APPPATH\Controllers\Home.php(22): CodeIgniter\Model->__construct()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:51:20 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(863): CodeIgniter\Model->builder()
+ 3 APPPATH\Models\Usermodel.php(14): CodeIgniter\Model->__call('select', [...])
+ 4 APPPATH\Controllers\Home.php(27): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:52:34 --> Call to undefined method CodeIgniter\Database\MySQLi\Result::numRows()
+in APPPATH\Models\Usermodel.php on line 21.
+ 1 APPPATH\Controllers\Home.php(27): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 2 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 3 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:53:02 --> Call to undefined method CodeIgniter\Database\MySQLi\Result::numRows()
+in APPPATH\Models\Usermodel.php on line 21.
+ 1 APPPATH\Controllers\Home.php(27): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 2 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 3 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 07:55:40 --> Call to undefined method CodeIgniter\Database\MySQLi\Result::countAllResults()
+in APPPATH\Models\Usermodel.php on line 21.
+ 1 APPPATH\Controllers\Home.php(27): App\Models\Usermodel->loginUser('admin', 'erav@2020')
+ 2 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->LoginUser()
+ 3 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 08:02:54 --> Undefined variable $_SESSION
+in APPPATH\Views\include\menubar.php on line 80.
+ 1 APPPATH\Views\include\menubar.php(80): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $_SESSION', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\include\\menubar.php', 80)
+ 2 APPPATH\Views\dashboard.php(4): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\include\\menubar.php')
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('dashboard', [], true)
+ 6 APPPATH\Controllers\Home.php(55): view('dashboard')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->Dashboard()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 08:03:20 --> Undefined variable $session
+in APPPATH\Views\include\menubar.php on line 80.
+ 1 APPPATH\Views\include\menubar.php(80): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\include\\menubar.php', 80)
+ 2 APPPATH\Views\dashboard.php(4): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\include\\menubar.php')
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\dashboard.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('dashboard', [], true)
+ 6 APPPATH\Controllers\Home.php(55): view('dashboard')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->Dashboard()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 08:23:00 --> Call to a member function destroy() on null
+in APPPATH\Controllers\Home.php on line 62.
+ 1 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->logout()
+ 2 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 08:38:26 --> Undefined variable $session
+in APPPATH\Views\include\header.php on line 5.
+ 1 APPPATH\Views\include\header.php(5): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $session', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\include\\header.php', 5)
+ 2 APPPATH\Views\login.php(1): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\include\\header.php')
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\login.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('login', [], true)
+ 6 APPPATH\Controllers\Home.php(16): view('login')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 15:32:31 --> Call to a member function getPost() on null
+in APPPATH\Models\Usermodel.php on line 36.
+ 1 APPPATH\Controllers\User.php(21): App\Models\Usermodel->Usertypeinsertupdate()
+ 2 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+ 3 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 15:40:23 --> Call to a member function Post() on null
+in APPPATH\Models\Usermodel.php on line 36.
+ 1 APPPATH\Controllers\User.php(22): App\Models\Usermodel->Usertypeinsertupdate()
+ 2 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+ 3 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 15:40:34 --> Call to a member function Post() on null
+in APPPATH\Models\Usermodel.php on line 36.
+ 1 APPPATH\Controllers\User.php(22): App\Models\Usermodel->Usertypeinsertupdate()
+ 2 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+ 3 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-03 17:05:16 --> Call to a member function Post() on null
+in APPPATH\Models\Usermodel.php on line 36.
+ 1 APPPATH\Controllers\User.php(22): App\Models\Usermodel->Usertypeinsertupdate()
+ 2 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+ 3 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-09-03 17:10:48 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(29): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-09-03 17:10:48 --> Call to a member function setFlashdata() on null
+in APPPATH\Models\Usermodel.php on line 83.
+ 1 APPPATH\Controllers\User.php(29): App\Models\Usermodel->Usertypeinsertupdate([...])
+ 2 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+ 3 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-09-03 17:14:11 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(29): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:16:38 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(29): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:16:44 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(29): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:17:45 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(29): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:17:56 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(29): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:18:13 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(29): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:18:41 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(29): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsertupdate()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:19:56 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:20:01 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:26:02 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:26:55 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:26:56 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:26:57 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:26:57 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:32:08 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(50): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:32:55 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(52): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:33:51 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(52): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(32): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:34:12 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(52): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(32): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:35:38 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(52): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:37:58 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(52): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:38:03 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(52): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:39:46 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(52): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:39:55 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(52): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(31): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:45:38 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(52): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(30): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:45:50 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(52): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(30): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-03 17:46:05 --> mysqli_sql_exception: Unknown column 'insertdatetime' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(52): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(30): App\Models\Usermodel->Usertypeinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Usertypeinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}

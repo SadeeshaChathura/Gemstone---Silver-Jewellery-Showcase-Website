@@ -1,0 +1,31 @@
+CRITICAL - 2023-10-01 17:48:36 --> You must set the database table to be used with your query.
+in SYSTEMPATH\Database\BaseConnection.php on line 883.
+ 1 SYSTEMPATH\Model.php(635): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(599): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Materialcategory.php(10): CodeIgniter\Model->countAllResults()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Materialcategory->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialcategory))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-01 18:15:18 --> Undefined variable $type
+in APPPATH\Views\materialcategory.php on line 280.
+ 1 APPPATH\Views\materialcategory.php(280): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $type', 'C:\\xampp_8.0\\htdocs\\sts_ctp_engineering\\app\\Views\\materialcategory.php', 280)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp_8.0\\htdocs\\sts_ctp_engineering\\app\\Views\\materialcategory.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('materialcategory', [], true)
+ 5 APPPATH\Controllers\Materialcategory.php(19): view('materialcategory', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Materialcategory->index()
+ 7 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialcategory))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-10-01 18:15:26 --> Undefined variable $type
+in APPPATH\Views\materialcategory.php on line 280.
+ 1 APPPATH\Views\materialcategory.php(280): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $type', 'C:\\xampp_8.0\\htdocs\\sts_ctp_engineering\\app\\Views\\materialcategory.php', 280)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp_8.0\\htdocs\\sts_ctp_engineering\\app\\Views\\materialcategory.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('materialcategory', [], true)
+ 5 APPPATH\Controllers\Materialcategory.php(19): view('materialcategory', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Materialcategory->index()
+ 7 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialcategory))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

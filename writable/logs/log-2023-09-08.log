@@ -1,0 +1,33 @@
+CRITICAL - 2023-09-08 17:02:32 --> Undefined variable $usertype
+in APPPATH\Views\useraccount.php on line 46.
+ 1 APPPATH\Views\useraccount.php(46): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $usertype', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\useraccount.php', 46)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\useraccount.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('useraccount', [], true)
+ 5 APPPATH\Controllers\User.php(69): view('useraccount')
+ 6 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->useraccount()
+ 7 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-08 17:15:11 --> Undefined variable $addcheck
+in APPPATH\Views\useraccount.php on line 52.
+ 1 APPPATH\Views\useraccount.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $addcheck', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\useraccount.php', 52)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\useraccount.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('useraccount', [], true)
+ 5 APPPATH\Controllers\User.php(73): view('useraccount', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->useraccount()
+ 7 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-08 17:15:44 --> Undefined variable $addcheck
+in APPPATH\Views\useraccount.php on line 52.
+ 1 APPPATH\Views\useraccount.php(52): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $addcheck', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\useraccount.php', 52)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\useraccount.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('useraccount', [], true)
+ 5 APPPATH\Controllers\User.php(73): view('useraccount', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->useraccount()
+ 7 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

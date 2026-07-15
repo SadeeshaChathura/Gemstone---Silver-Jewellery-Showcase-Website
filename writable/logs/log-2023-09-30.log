@@ -1,0 +1,26 @@
+ERROR - 2023-09-30 15:49:24 --> mysqli_sql_exception: Unknown column 'tbl_user_idtbl_user' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Productmodel.php(45): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\Product.php(53): App\Models\Productmodel->Productinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\Product->Productinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-30 15:50:15 --> mysqli_sql_exception: Unknown column 'tbl_user_idtbl_user' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `tb...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `tb...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `tb...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tb...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Productmodel.php(45): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\Product.php(53): App\Models\Productmodel->Productinsertupdate(Array)
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\Product->Productinsert()
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Product))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}

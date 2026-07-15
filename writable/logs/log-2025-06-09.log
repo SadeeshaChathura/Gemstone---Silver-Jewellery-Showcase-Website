@@ -1,0 +1,342 @@
+CRITICAL - 2025-06-09 16:47:58 --> Class "App\Models\TourRequestModel" not found
+in APPPATH\Controllers\Inquiry.php on line 16.
+ 1 SYSTEMPATH\CodeIgniter.php(887): App\Controllers\Inquiry->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 16:48:33 --> Class "App\Models\TourRequestModel" not found
+in APPPATH\Controllers\Inquiry.php on line 16.
+ 1 SYSTEMPATH\CodeIgniter.php(887): App\Controllers\Inquiry->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 16:49:24 --> Class "App\Models\TourRequestModel" not found
+in APPPATH\Controllers\Inquiry.php on line 16.
+ 1 SYSTEMPATH\CodeIgniter.php(887): App\Controllers\Inquiry->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 16:50:11 --> Class "App\Models\TourRequestModel" not found
+in APPPATH\Controllers\Inquiry.php on line 16.
+ 1 SYSTEMPATH\CodeIgniter.php(887): App\Controllers\Inquiry->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 16:53:26 --> Class "App\Models\BaseController" not found
+in APPPATH\Controllers\Inquiry.php on line 9.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(306): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(285): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\xampp\\htdocs\\asian_island\\app\\Controllers\\Inquiry.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(263): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Inquiry')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Inquiry')
+ 5 SYSTEMPATH\CodeIgniter.php(873): class_exists('\\App\\Controllers\\Inquiry', true)
+ 6 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 16:53:37 --> Class "App\Models\BaseController" not found
+in APPPATH\Controllers\Inquiry.php on line 9.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(306): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(285): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\xampp\\htdocs\\asian_island\\app\\Controllers\\Inquiry.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(263): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Inquiry')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Inquiry')
+ 5 SYSTEMPATH\CodeIgniter.php(873): class_exists('\\App\\Controllers\\Inquiry', true)
+ 6 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 16:53:39 --> Class "App\Models\BaseController" not found
+in APPPATH\Controllers\Inquiry.php on line 9.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(306): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(285): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\xampp\\htdocs\\asian_island\\app\\Controllers\\Inquiry.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(263): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Inquiry')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Inquiry')
+ 5 SYSTEMPATH\CodeIgniter.php(873): class_exists('\\App\\Controllers\\Inquiry', true)
+ 6 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 16:53:49 --> Class "App\Models\BaseController" not found
+in APPPATH\Controllers\Inquiry.php on line 9.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(306): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(285): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\xampp\\htdocs\\asian_island\\app\\Controllers\\Inquiry.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(263): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Inquiry')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Inquiry')
+ 5 SYSTEMPATH\CodeIgniter.php(873): class_exists('\\App\\Controllers\\Inquiry', true)
+ 6 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 16:53:49 --> Class "App\Models\BaseController" not found
+in APPPATH\Controllers\Inquiry.php on line 9.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(306): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(285): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\xampp\\htdocs\\asian_island\\app\\Controllers\\Inquiry.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(263): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Inquiry')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Inquiry')
+ 5 SYSTEMPATH\CodeIgniter.php(873): class_exists('\\App\\Controllers\\Inquiry', true)
+ 6 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 16:53:49 --> Class "App\Models\BaseController" not found
+in APPPATH\Controllers\Inquiry.php on line 9.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(306): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(285): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\xampp\\htdocs\\asian_island\\app\\Controllers\\Inquiry.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(263): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Inquiry')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Inquiry')
+ 5 SYSTEMPATH\CodeIgniter.php(873): class_exists('\\App\\Controllers\\Inquiry', true)
+ 6 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 16:53:51 --> Class "App\Models\BaseController" not found
+in APPPATH\Controllers\Inquiry.php on line 9.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(306): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(285): CodeIgniter\Autoloader\Autoloader->includeFile('D:\\xampp\\htdocs\\asian_island\\app\\Controllers\\Inquiry.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(263): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Inquiry')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Inquiry')
+ 5 SYSTEMPATH\CodeIgniter.php(873): class_exists('\\App\\Controllers\\Inquiry', true)
+ 6 SYSTEMPATH\CodeIgniter.php(479): CodeIgniter\CodeIgniter->startController()
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 16:54:36 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:01 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:02 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:15 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:16 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:16 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:16 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:16 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:16 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:17 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:17 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:17 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:17 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:17 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:17 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:18 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:18 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:18 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:18 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:37 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:38 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:39 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:39 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:55:40 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:56:03 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:56:05 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:56:06 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:56:07 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:56:08 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:56:20 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:56:26 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:56:53 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:56:56 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:57:39 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:58:16 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:58:17 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:58:53 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:58:59 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 16:59:40 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:00:03 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:00:11 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:03:46 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:03:47 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:04:19 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:04:39 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:05:04 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:05:36 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:05:36 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:05:37 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:05:37 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:05:37 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:06:32 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:06:33 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:06:33 --> Trait "App\Controllers\ResponseTrait" not found
+in APPPATH\Controllers\Inquiry.php on line 10.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-06-09 17:28:46 --> syntax error, unexpected token ";"
+in APPPATH\Views\inquiry.php on line 143.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('inquiry', [], true)
+ 3 APPPATH\Controllers\Inquiry.php(21): view('inquiry')
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Inquiry->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inquiry))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 17:59:58 --> Class "App\Models\TourRequestsModel" not found
+in APPPATH\Controllers\Inquiry.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(887): App\Controllers\Inquiry->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 18:05:04 --> Undefined property: App\Controllers\Inquiry::$tourRequestsModel
+in APPPATH\Controllers\Inquiry.php on line 62.
+ 1 APPPATH\Controllers\Inquiry.php(62): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Inquiry::$tourRequestsModel', 'D:\\xampp\\htdocs\\asian_island\\app\\Controllers\\Inquiry.php', 62)
+ 2 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Inquiry->submit()
+ 3 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inquiry))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 18:06:28 --> Class "App\Models\TourRequestsModel" not found
+in APPPATH\Controllers\Inquiry.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(887): App\Controllers\Inquiry->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-06-09 18:07:49 --> Class "App\Models\TourRequestsModel" not found
+in APPPATH\Controllers\Inquiry.php on line 62.
+ 1 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Inquiry->submit()
+ 2 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inquiry))
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-09 18:09:42 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in D:\xampp\htdocs\asian_island\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\xampp\htdocs\asian_island\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\xampp\htdocs\asian_island\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\xampp\htdocs\asian_island\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\xampp\htdocs\asian_island\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\xampp\htdocs\asian_island\system\Model.php(319): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\xampp\htdocs\asian_island\system\BaseModel.php(788): CodeIgniter\Model->doInsert(Array)
+#6 D:\xampp\htdocs\asian_island\system\Model.php(715): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\xampp\htdocs\asian_island\app\Controllers\Inquiry.php(64): CodeIgniter\Model->insert(Array)
+#8 D:\xampp\htdocs\asian_island\system\CodeIgniter.php(915): App\Controllers\Inquiry->submit()
+#9 D:\xampp\htdocs\asian_island\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inquiry))
+#10 D:\xampp\htdocs\asian_island\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp\htdocs\asian_island\index.php(79): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-06-09 18:09:42 --> Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_requests` (`name`, `email`, `whatsapp`, `arrival_date`, `departure_date`, `special_requests`, `status`, `recaptcha_response`, `insertdatetime`, `updated_at`) VALUES (:name:, :email:, :whatsapp:, :arrival_date:, :departure_date:, :special_requests:, :status:, :recaptcha_response:, :insertdatetime:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(319): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(788): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(715): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Inquiry.php(64): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Inquiry->submit()
+ 7 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inquiry))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-06-09 18:11:02 --> mysqli_sql_exception: Unknown column 'updated_at' in 'field list' in D:\xampp\htdocs\asian_island\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\xampp\htdocs\asian_island\system\Database\MySQLi\Connection.php(306): mysqli->query('INSERT INTO `to...', 0)
+#1 D:\xampp\htdocs\asian_island\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `to...')
+#2 D:\xampp\htdocs\asian_island\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `to...')
+#3 D:\xampp\htdocs\asian_island\system\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `to...', Array, false)
+#4 D:\xampp\htdocs\asian_island\system\Model.php(319): CodeIgniter\Database\BaseBuilder->insert()
+#5 D:\xampp\htdocs\asian_island\system\BaseModel.php(788): CodeIgniter\Model->doInsert(Array)
+#6 D:\xampp\htdocs\asian_island\system\Model.php(715): CodeIgniter\BaseModel->insert(Array, true)
+#7 D:\xampp\htdocs\asian_island\app\Controllers\Inquiry.php(64): CodeIgniter\Model->insert(Array)
+#8 D:\xampp\htdocs\asian_island\system\CodeIgniter.php(915): App\Controllers\Inquiry->submit()
+#9 D:\xampp\htdocs\asian_island\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inquiry))
+#10 D:\xampp\htdocs\asian_island\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 D:\xampp\htdocs\asian_island\index.php(79): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-06-09 18:11:02 --> Unknown column 'updated_at' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2309): CodeIgniter\Database\BaseConnection->query('INSERT INTO `tour_requests` (`name`, `email`, `whatsapp`, `arrival_date`, `departure_date`, `special_requests`, `status`, `recaptcha_response`, `insertdatetime`, `updated_at`) VALUES (:name:, :email:, :whatsapp:, :arrival_date:, :departure_date:, :special_requests:, :status:, :recaptcha_response:, :insertdatetime:, :updated_at:)', [...], false)
+ 2 SYSTEMPATH\Model.php(319): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(788): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(715): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Inquiry.php(64): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Inquiry->submit()
+ 7 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Inquiry))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

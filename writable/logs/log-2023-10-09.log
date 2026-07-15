@@ -1,0 +1,36 @@
+CRITICAL - 2023-10-09 04:16:14 --> The framework needs the following extension(s) installed and loaded: intl.
+in SYSTEMPATH\CodeIgniter.php on line 246.
+ 1 SYSTEMPATH\CodeIgniter.php(246): CodeIgniter\Exceptions\FrameworkException::forMissingExtension('intl')
+ 2 SYSTEMPATH\CodeIgniter.php(210): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+ 3 FCPATH\index.php(67): CodeIgniter\CodeIgniter->initialize()
+CRITICAL - 2023-10-09 04:16:14 --> Uncaught TypeError: CodeIgniter\HTTP\SiteURIFactory::__construct(): Argument #1 ($appConfig) must be of type Config\App, null given, called in C:\xamppNew\htdocs\academic_site\system\Config\Services.php on line 715 and defined in C:\xamppNew\htdocs\academic_site\system\HTTP\SiteURIFactory.php:28
+Stack trace:
+#0 C:\xamppNew\htdocs\academic_site\system\Config\Services.php(715): CodeIgniter\HTTP\SiteURIFactory->__construct(NULL, Object(CodeIgniter\Superglobals))
+#1 C:\xamppNew\htdocs\academic_site\system\Config\BaseService.php(258): CodeIgniter\Config\Services::siteurifactory(NULL, Object(CodeIgniter\Superglobals), false)
+#2 C:\xamppNew\htdocs\academic_site\system\Config\BaseService.php(199): CodeIgniter\Config\BaseService::__callStatic('siteurifactory', Array)
+#3 C:\xamppNew\htdocs\academic_site\system\Config\Services.php(709): CodeIgniter\Config\BaseService::getSharedInstance('siteurifactory', NULL, Object(CodeIgniter\Superglobals))
+#4 C:\xamppNew\htdocs\academic_site\system\Config\BaseService.php(258): CodeIgniter\Config\Services::siteurifactory(NULL, Object(CodeIgniter\Superglobals))
+#5 C:\xamppNew\htdocs\academic_site\system\Config\Services.php(796): CodeIgniter\Config\BaseService::__callStatic('siteurifactory', Array)
+#6 C:\xamppNew\htdocs\academic_site\system\Config\BaseService.php(258): CodeIgniter\Config\Services::uri(NULL, false)
+#7 C:\xamppNew\htdocs\academic_site\system\Config\BaseService.php(199): CodeIgniter\Config\BaseService::__callStatic('uri', Array)
+#8 C:\xamppNew\htdocs\academic_site\system\Config\Services.php(791): CodeIgniter\Config\BaseService::getSharedInstance('uri', NULL)
+#9 C:\xamppNew\htdocs\academic_site\system\Config\BaseService.php(258): CodeIgniter\Config\Services::uri()
+#10 C:\xamppNew\htdocs\academic_site\system\Config\Services.php(565): CodeIgniter\Config\BaseService::__callStatic('uri', Array)
+#11 C:\xamppNew\htdocs\academic_site\system\Config\Services.php(523): CodeIgniter\Config\Services::incomingrequest(NULL, false)
+#12 C:\xamppNew\htdocs\academic_site\system\Config\BaseService.php(258): CodeIgniter\Config\Services::request(NULL, false)
+#13 C:\xamppNew\htdocs\academic_site\system\Config\BaseService.php(199): CodeIgniter\Config\BaseService::__callStatic('request', Array)
+#14 C:\xamppNew\htdocs\academic_site\system\Config\Services.php(519): CodeIgniter\Config\BaseService::getSharedInstance('request', NULL)
+#15 C:\xamppNew\htdocs\academic_site\system\Config\BaseService.php(258): CodeIgniter\Config\Services::request()
+#16 C:\xamppNew\htdocs\academic_site\system\Debug\Exceptions.php(135): CodeIgniter\Config\BaseService::__callStatic('request', Array)
+#17 [internal function]: CodeIgniter\Debug\Exceptions->exceptionHandler(Object(CodeIgniter\Exceptions\FrameworkException))
+#18 {main}
+  thrown
+【Previous Exception】
+CodeIgniter\Exceptions\FrameworkException
+The framework needs the following extension(s) installed and loaded: intl.
+#0 C:\xamppNew\htdocs\academic_site\system\CodeIgniter.php(246): CodeIgniter\Exceptions\FrameworkException::forMissingExtension('intl')
+#1 C:\xamppNew\htdocs\academic_site\system\CodeIgniter.php(210): CodeIgniter\CodeIgniter->resolvePlatformExtensions()
+#2 C:\xamppNew\htdocs\academic_site\index.php(67): CodeIgniter\CodeIgniter->initialize()
+#3 {main}
+in SYSTEMPATH\HTTP\SiteURIFactory.php on line 28.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()

@@ -1,0 +1,135 @@
+ERROR - 2023-10-04 15:41:21 --> mysqli_sql_exception: Column 'status' in where clause is ambiguous in C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `tbl_mat...', 0)
+#1 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tbl_mat...')
+#2 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tbl_mat...')
+#3 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_mat...', Array, false)
+#4 C:\xampp_8.0\htdocs\sts_ctp_engineering\app\Models\Materialmodel.php(127): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_8.0\htdocs\sts_ctp_engineering\app\Controllers\Materialdetail.php(131): App\Models\Materialmodel->Materialdetail_view('3')
+#6 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(915): App\Controllers\Materialdetail->Materialdetailview()
+#7 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialdetail))
+#8 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp_8.0\htdocs\sts_ctp_engineering\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-10-04 15:41:21 --> Column 'status' in where clause is ambiguous
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_material`.*
+FROM `tbl_material`
+JOIN `tbl_material_category` ON `tbl_material_category`.`idtbl_material_category` = `tbl_material`.`tbl_material_category_idtbl_material_category`
+JOIN `tbl_sub_material` ON `tbl_sub_material`.`idtbl_sub_material` = `tbl_material`.`tbl_sub_material_idtbl_sub_material`
+WHERE `idtbl_material` = :idtbl_material:
+AND `status` = :status:', [...], false)
+ 2 APPPATH\Models\Materialmodel.php(127): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Materialdetail.php(131): App\Models\Materialmodel->Materialdetail_view('3')
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Materialdetail->Materialdetailview()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialdetail))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-10-04 15:41:25 --> mysqli_sql_exception: Column 'status' in where clause is ambiguous in C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `tbl_mat...', 0)
+#1 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tbl_mat...')
+#2 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tbl_mat...')
+#3 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_mat...', Array, false)
+#4 C:\xampp_8.0\htdocs\sts_ctp_engineering\app\Models\Materialmodel.php(127): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_8.0\htdocs\sts_ctp_engineering\app\Controllers\Materialdetail.php(131): App\Models\Materialmodel->Materialdetail_view('3')
+#6 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(915): App\Controllers\Materialdetail->Materialdetailview()
+#7 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialdetail))
+#8 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp_8.0\htdocs\sts_ctp_engineering\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-10-04 15:41:25 --> Column 'status' in where clause is ambiguous
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_material`.*
+FROM `tbl_material`
+JOIN `tbl_material_category` ON `tbl_material_category`.`idtbl_material_category` = `tbl_material`.`tbl_material_category_idtbl_material_category`
+JOIN `tbl_sub_material` ON `tbl_sub_material`.`idtbl_sub_material` = `tbl_material`.`tbl_sub_material_idtbl_sub_material`
+WHERE `idtbl_material` = :idtbl_material:
+AND `status` = :status:', [...], false)
+ 2 APPPATH\Models\Materialmodel.php(127): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Materialdetail.php(131): App\Models\Materialmodel->Materialdetail_view('3')
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Materialdetail->Materialdetailview()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialdetail))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-10-04 15:42:22 --> mysqli_sql_exception: Column 'status' in where clause is ambiguous in C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `tbl_mat...', 0)
+#1 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tbl_mat...')
+#2 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tbl_mat...')
+#3 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_mat...', Array, false)
+#4 C:\xampp_8.0\htdocs\sts_ctp_engineering\app\Models\Materialmodel.php(127): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_8.0\htdocs\sts_ctp_engineering\app\Controllers\Materialdetail.php(131): App\Models\Materialmodel->Materialdetail_view('3')
+#6 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(915): App\Controllers\Materialdetail->Materialdetailview()
+#7 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialdetail))
+#8 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp_8.0\htdocs\sts_ctp_engineering\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-10-04 15:42:22 --> Column 'status' in where clause is ambiguous
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_material`.*
+FROM `tbl_material`
+JOIN `tbl_material_category` ON `tbl_material_category`.`idtbl_material_category` = `tbl_material`.`tbl_material_category_idtbl_material_category`
+JOIN `tbl_sub_material` ON `tbl_sub_material`.`idtbl_sub_material` = `tbl_material`.`tbl_sub_material_idtbl_sub_material`
+WHERE `idtbl_material` = :idtbl_material:
+AND `status` = :status:', [...], false)
+ 2 APPPATH\Models\Materialmodel.php(127): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Materialdetail.php(131): App\Models\Materialmodel->Materialdetail_view('3')
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Materialdetail->Materialdetailview()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialdetail))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-10-04 15:46:30 --> mysqli_sql_exception: Column 'status' in where clause is ambiguous in C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `tbl_mat...', 0)
+#1 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tbl_mat...')
+#2 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tbl_mat...')
+#3 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_mat...', Array, false)
+#4 C:\xampp_8.0\htdocs\sts_ctp_engineering\app\Models\Materialmodel.php(127): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_8.0\htdocs\sts_ctp_engineering\app\Controllers\Materialdetail.php(93): App\Models\Materialmodel->Materialdetail_view('3')
+#6 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(915): App\Controllers\Materialdetail->Materialdetailview()
+#7 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialdetail))
+#8 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp_8.0\htdocs\sts_ctp_engineering\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-10-04 15:46:30 --> Column 'status' in where clause is ambiguous
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_material`.*
+FROM `tbl_material`
+JOIN `tbl_material_category` ON `tbl_material_category`.`idtbl_material_category` = `tbl_material`.`tbl_material_category_idtbl_material_category`
+JOIN `tbl_sub_material` ON `tbl_sub_material`.`idtbl_sub_material` = `tbl_material`.`tbl_sub_material_idtbl_sub_material`
+WHERE `idtbl_material` = :idtbl_material:
+AND `status` = :status:', [...], false)
+ 2 APPPATH\Models\Materialmodel.php(127): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Materialdetail.php(93): App\Models\Materialmodel->Materialdetail_view('3')
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Materialdetail->Materialdetailview()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialdetail))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-10-04 15:53:45 --> mysqli_sql_exception: Column 'status' in where clause is ambiguous in C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `tbl_mat...', 0)
+#1 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tbl_mat...')
+#2 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tbl_mat...')
+#3 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_mat...', Array, false)
+#4 C:\xampp_8.0\htdocs\sts_ctp_engineering\app\Models\Materialmodel.php(127): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_8.0\htdocs\sts_ctp_engineering\app\Controllers\Materialdetail.php(93): App\Models\Materialmodel->Materialdetail_view('3')
+#6 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(915): App\Controllers\Materialdetail->Materialdetailview()
+#7 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialdetail))
+#8 C:\xampp_8.0\htdocs\sts_ctp_engineering\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp_8.0\htdocs\sts_ctp_engineering\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-10-04 15:53:45 --> Column 'status' in where clause is ambiguous
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `tbl_material`.*
+FROM `tbl_material`
+JOIN `tbl_material_category` ON `tbl_material_category`.`idtbl_material_category` = `tbl_material`.`tbl_material_category_idtbl_material_category`
+JOIN `tbl_sub_material` ON `tbl_sub_material`.`idtbl_sub_material` = `tbl_material`.`tbl_sub_material_idtbl_sub_material`
+WHERE `idtbl_material` = :idtbl_material:
+AND `status` = :status:', [...], false)
+ 2 APPPATH\Models\Materialmodel.php(127): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Materialdetail.php(93): App\Models\Materialmodel->Materialdetail_view('3')
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Materialdetail->Materialdetailview()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Materialdetail))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

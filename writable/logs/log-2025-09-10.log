@@ -1,0 +1,46 @@
+ERROR - 2025-09-10 12:48:45 --> mysqli_sql_exception: Table 'calcitex_asianisland.tbl_banner' doesn't exist in D:\xampp\htdocs\asian_island\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\xampp\htdocs\asian_island\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `idtbl_b...', 0)
+#1 D:\xampp\htdocs\asian_island\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `idtbl_b...')
+#2 D:\xampp\htdocs\asian_island\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `idtbl_b...')
+#3 D:\xampp\htdocs\asian_island\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `idtbl_b...', Array, false)
+#4 D:\xampp\htdocs\asian_island\app\Controllers\Home.php(38): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\asian_island\system\CodeIgniter.php(915): App\Controllers\Home->index()
+#6 D:\xampp\htdocs\asian_island\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 D:\xampp\htdocs\asian_island\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp\htdocs\asian_island\index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-10 12:48:45 --> Table 'calcitex_asianisland.tbl_banner' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `idtbl_banner`, `web_images`, `mobile_images`
+FROM `tbl_banner`
+WHERE `status` = :status:
+ORDER BY `idtbl_banner` DESC', [...], false)
+ 2 APPPATH\Controllers\Home.php(38): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2025-09-10 12:50:48 --> mysqli_sql_exception: Table 'calcitex_asianisland.tbl_banner' doesn't exist in D:\xampp\htdocs\asian_island\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\xampp\htdocs\asian_island\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `idtbl_b...', 0)
+#1 D:\xampp\htdocs\asian_island\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `idtbl_b...')
+#2 D:\xampp\htdocs\asian_island\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `idtbl_b...')
+#3 D:\xampp\htdocs\asian_island\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `idtbl_b...', Array, false)
+#4 D:\xampp\htdocs\asian_island\app\Controllers\Home.php(38): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\asian_island\system\CodeIgniter.php(915): App\Controllers\Home->index()
+#6 D:\xampp\htdocs\asian_island\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 D:\xampp\htdocs\asian_island\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 D:\xampp\htdocs\asian_island\index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2025-09-10 12:50:48 --> Table 'calcitex_asianisland.tbl_banner' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `idtbl_banner`, `web_images`, `mobile_images`
+FROM `tbl_banner`
+WHERE `status` = :status:
+ORDER BY `idtbl_banner` DESC', [...], false)
+ 2 APPPATH\Controllers\Home.php(38): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,31 @@
+CRITICAL - 2023-09-07 17:41:53 --> Undefined variable $full
+in APPPATH\Views\usertype.php on line 105.
+ 1 APPPATH\Views\usertype.php(105): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $full', 'C:\\xampp\\htdocs\\project_template\\app\\Views\\usertype.php', 105)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\project_template\\app\\Views\\usertype.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('usertype', [], true)
+ 5 APPPATH\Controllers\User.php(18): view('usertype')
+ 6 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->usertype()
+ 7 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 17:43:27 --> Undefined constant "full"
+in APPPATH\Views\usertype.php on line 105.
+ 1 SYSTEMPATH\View\View.php(226): include()
+ 2 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('usertype', [], true)
+ 4 APPPATH\Controllers\User.php(18): view('usertype')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->usertype()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-07 17:46:54 --> Undefined constant "full"
+in APPPATH\Views\usertype.php on line 105.
+ 1 SYSTEMPATH\View\View.php(226): include()
+ 2 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('usertype', [], true)
+ 4 APPPATH\Controllers\User.php(18): view('usertype')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->usertype()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

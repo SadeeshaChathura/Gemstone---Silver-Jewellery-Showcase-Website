@@ -1,0 +1,27 @@
+ERROR - 2026-04-23 07:14:01 --> mysqli_sql_exception: Unknown column 'DISTINCT' in 'field list' in D:\xampp\htdocs\notevole\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 D:\xampp\htdocs\notevole\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `DISTINC...', 0)
+#1 D:\xampp\htdocs\notevole\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `DISTINC...')
+#2 D:\xampp\htdocs\notevole\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `DISTINC...')
+#3 D:\xampp\htdocs\notevole\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `DISTINC...', Array, false)
+#4 D:\xampp\htdocs\notevole\app\Models\ShopModel.php(123): CodeIgniter\Database\BaseBuilder->get()
+#5 D:\xampp\htdocs\notevole\app\Controllers\Shop.php(23): App\Models\ShopModel->getActiveColors()
+#6 D:\xampp\htdocs\notevole\system\CodeIgniter.php(915): App\Controllers\Shop->index()
+#7 D:\xampp\htdocs\notevole\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Shop))
+#8 D:\xampp\htdocs\notevole\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 D:\xampp\htdocs\notevole\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2026-04-23 07:14:01 --> Unknown column 'DISTINCT' in 'field list'
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `DISTINCT` `color`
+FROM `tbl_product`
+WHERE `status` = :status:
+AND `color` IS NOT NULL
+AND `color` != :color:
+ORDER BY `color` ASC', [...], false)
+ 2 APPPATH\Models\ShopModel.php(123): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Shop.php(23): App\Models\ShopModel->getActiveColors()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Shop->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Shop))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,424 @@
+CRITICAL - 2023-09-14 16:32:27 --> Attempt to read property "tbl_menu_list_idtbl_menu_list" on string
+in APPPATH\Models\Usermodel.php on line 448.
+ 1 APPPATH\Models\Usermodel.php(448): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "tbl_menu_list_idtbl_menu_list" on string', 'C:\\xampp\\htdocs\\project_template\\app\\Models\\Usermodel.php', 448)
+ 2 APPPATH\Controllers\User.php(170): App\Models\Usermodel->Userpermission_edit('28')
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->Permissionedit()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-14 16:32:28 --> Attempt to read property "tbl_menu_list_idtbl_menu_list" on string
+in APPPATH\Models\Usermodel.php on line 448.
+ 1 APPPATH\Models\Usermodel.php(448): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "tbl_menu_list_idtbl_menu_list" on string', 'C:\\xampp\\htdocs\\project_template\\app\\Models\\Usermodel.php', 448)
+ 2 APPPATH\Controllers\User.php(170): App\Models\Usermodel->Userpermission_edit('28')
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->Permissionedit()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-14 16:32:46 --> Attempt to read property "tbl_menu_list_idtbl_menu_list" on string
+in APPPATH\Models\Usermodel.php on line 448.
+ 1 APPPATH\Models\Usermodel.php(448): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "tbl_menu_list_idtbl_menu_list" on string', 'C:\\xampp\\htdocs\\project_template\\app\\Models\\Usermodel.php', 448)
+ 2 APPPATH\Controllers\User.php(170): App\Models\Usermodel->Userpermission_edit('28')
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->Permissionedit()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-14 16:34:03 --> Attempt to read property "tbl_menu_list_idtbl_menu_list" on string
+in APPPATH\Models\Usermodel.php on line 448.
+ 1 APPPATH\Models\Usermodel.php(448): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "tbl_menu_list_idtbl_menu_list" on string', 'C:\\xampp\\htdocs\\project_template\\app\\Models\\Usermodel.php', 448)
+ 2 APPPATH\Controllers\User.php(170): App\Models\Usermodel->Userpermission_edit('28')
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->Permissionedit()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2023-09-14 16:35:22 --> Attempt to read property "tbl_menu_list_idtbl_menu_list" on string
+in APPPATH\Models\Usermodel.php on line 448.
+ 1 APPPATH\Models\Usermodel.php(448): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "tbl_menu_list_idtbl_menu_list" on string', 'C:\\xampp\\htdocs\\project_template\\app\\Models\\Usermodel.php', 448)
+ 2 APPPATH\Controllers\User.php(170): App\Models\Usermodel->Userpermission_edit('28')
+ 3 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->Permissionedit()
+ 4 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 5 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-09-14 16:52:02 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(530): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(178): App\Models\Usermodel->Userpermission_status('28', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('28', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 16:52:19 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(530): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(178): App\Models\Usermodel->Userpermission_status('2', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('2', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 16:57:34 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(530): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('28', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('28', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 16:59:21 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(530): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('28', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('28', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 16:59:28 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(530): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('28', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('28', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:01:18 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(530): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('27', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('27', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:01:50 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(530): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('3', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('3', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:01:53 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(530): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('27', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('27', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:05:30 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(531): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('27', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('27', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:06:38 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(511): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('27', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('27', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:06:55 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(511): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('27', '3')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('27', '3')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:10:02 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(511): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('27', '1')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('27', '1')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:11:16 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(511): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('3', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('3', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:11:21 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(511): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('3', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('3', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:11:56 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(511): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('28', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionstatus('28', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:13:34 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(511): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermission_status('27', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('27', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-09-14 17:13:53 --> Call to undefined method App\Models\Usermodel::Userpermission_status
+in SYSTEMPATH\Model.php on line 873.
+ 1 APPPATH\Controllers\User.php(177): CodeIgniter\Model->__call('Userpermission_status', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('27', '2')
+ 3 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-09-14 17:14:18 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(511): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('27', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('27', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:14:21 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(511): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('27', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('27', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:15:30 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(531): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('3', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('3', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:15:33 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(531): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('27', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('27', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:16:06 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(531): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('27', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('27', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:20:01 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(512): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('27', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('27', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:20:36 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(512): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('28', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('28', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:20:48 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(512): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('28', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('28', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:20:57 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(512): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('28', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('28', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:22:43 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(512): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('28', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('28', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:22:49 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(512): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('28', '3')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('28', '3')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:26:14 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(512): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('5', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('5', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+ERROR - 2023-09-14 17:31:55 --> mysqli_sql_exception: Unknown column 'updateuser' in 'field list' in C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\project_template\system\Database\MySQLi\Connection.php(306): mysqli->query('UPDATE `tbl_use...', 0)
+#1 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `tbl_use...')
+#2 C:\xampp\htdocs\project_template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `tbl_use...')
+#3 C:\xampp\htdocs\project_template\system\Database\BaseBuilder.php(2476): CodeIgniter\Database\BaseConnection->query('UPDATE `tbl_use...', Array, false)
+#4 C:\xampp\htdocs\project_template\app\Models\Usermodel.php(514): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 C:\xampp\htdocs\project_template\app\Controllers\User.php(177): App\Models\Usermodel->Userpermissionstatus('6', '2')
+#6 C:\xampp\htdocs\project_template\system\CodeIgniter.php(915): App\Controllers\User->Permissionuserstatus('6', '2')
+#7 C:\xampp\htdocs\project_template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#8 C:\xampp\htdocs\project_template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\project_template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}

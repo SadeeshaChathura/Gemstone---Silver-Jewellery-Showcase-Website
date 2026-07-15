@@ -1,0 +1,69 @@
+ERROR - 2023-10-07 09:59:20 --> mysqli_sql_exception: Table 'template_db.tbl_designation' doesn't exist in C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `idtbl_d...', 0)
+#1 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `idtbl_d...')
+#2 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `idtbl_d...')
+#3 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `idtbl_d...', Array, false)
+#4 C:\xampp_8.0\htdocs\codelgniter_4_Template\app\Models\Employeemodel.php(15): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_8.0\htdocs\codelgniter_4_Template\app\Controllers\Employee.php(15): App\Models\Employeemodel->designationlist()
+#6 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\CodeIgniter.php(915): App\Controllers\Employee->index()
+#7 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Employee))
+#8 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp_8.0\htdocs\codelgniter_4_Template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-10-07 09:59:20 --> Table 'template_db.tbl_designation' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `idtbl_designation`, `designation`
+FROM `tbl_designation`', [], false)
+ 2 APPPATH\Models\Employeemodel.php(15): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Employee.php(15): App\Models\Employeemodel->designationlist()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Employee->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Employee))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-10-07 10:01:00 --> mysqli_sql_exception: Table 'template_db.tbl_designation' doesn't exist in C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `idtbl_d...', 0)
+#1 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `idtbl_d...')
+#2 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `idtbl_d...')
+#3 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `idtbl_d...', Array, false)
+#4 C:\xampp_8.0\htdocs\codelgniter_4_Template\app\Models\Employeemodel.php(15): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_8.0\htdocs\codelgniter_4_Template\app\Controllers\Employee.php(15): App\Models\Employeemodel->designationlist()
+#6 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\CodeIgniter.php(915): App\Controllers\Employee->index()
+#7 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Employee))
+#8 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp_8.0\htdocs\codelgniter_4_Template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-10-07 10:01:00 --> Table 'template_db.tbl_designation' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `idtbl_designation`, `designation`
+FROM `tbl_designation`', [], false)
+ 2 APPPATH\Models\Employeemodel.php(15): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Employee.php(15): App\Models\Employeemodel->designationlist()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Employee->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Employee))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2023-10-07 10:01:25 --> mysqli_sql_exception: Table 'template_db.tbl_designation' doesn't exist in C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `idtbl_d...', 0)
+#1 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `idtbl_d...')
+#2 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `idtbl_d...')
+#3 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `idtbl_d...', Array, false)
+#4 C:\xampp_8.0\htdocs\codelgniter_4_Template\app\Models\Employeemodel.php(15): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp_8.0\htdocs\codelgniter_4_Template\app\Controllers\Employee.php(15): App\Models\Employeemodel->designationlist()
+#6 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\CodeIgniter.php(915): App\Controllers\Employee->index()
+#7 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Employee))
+#8 C:\xampp_8.0\htdocs\codelgniter_4_Template\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp_8.0\htdocs\codelgniter_4_Template\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+CRITICAL - 2023-10-07 10:01:25 --> Table 'template_db.tbl_designation' doesn't exist
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `idtbl_designation`, `designation`
+FROM `tbl_designation`', [], false)
+ 2 APPPATH\Models\Employeemodel.php(15): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Employee.php(15): App\Models\Employeemodel->designationlist()
+ 4 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Employee->index()
+ 5 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Employee))
+ 6 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

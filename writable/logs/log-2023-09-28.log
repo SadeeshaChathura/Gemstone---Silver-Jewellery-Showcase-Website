@@ -1,0 +1,11 @@
+CRITICAL - 2023-09-28 08:35:45 --> Undefined variable $addcheck
+in APPPATH\Views\employee.php on line 156.
+ 1 APPPATH\Views\employee.php(156): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $addcheck', 'C:\\xampp_8.0\\htdocs\\project_template\\app\\Views\\employee.php', 156)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp_8.0\\htdocs\\project_template\\app\\Views\\employee.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('employee', [], true)
+ 5 APPPATH\Controllers\Employee.php(13): view('employee')
+ 6 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Employee->index()
+ 7 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Employee))
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,78 @@
+ERROR - 2024-12-09 05:10:23 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'template_db' in C:\xampp\htdocs\academic_site\system\Database\MySQLi\Connection.php:185
+Stack trace:
+#0 C:\xampp\htdocs\academic_site\system\Database\MySQLi\Connection.php(185): mysqli->real_connect('localhost', 'root', '', 'template_db', 3306, '', 0)
+#1 C:\xampp\htdocs\academic_site\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\academic_site\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\academic_site\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\academic_site\app\Models\Homemodel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\academic_site\app\Controllers\Home.php(17): App\Models\Homemodel->getbannerlist()
+#6 C:\xampp\htdocs\academic_site\system\CodeIgniter.php(915): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\academic_site\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\academic_site\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\academic_site\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'template_db' in C:\xampp\htdocs\academic_site\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\xampp\htdocs\academic_site\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\academic_site\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\academic_site\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\academic_site\app\Models\Homemodel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\academic_site\app\Controllers\Home.php(17): App\Models\Homemodel->getbannerlist()
+#5 C:\xampp\htdocs\academic_site\system\CodeIgniter.php(915): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\academic_site\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\academic_site\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\academic_site\index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-12-09 05:10:23 --> Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'template_db'
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbl_slideshow`
+WHERE `status` = :status:', [...], false)
+ 3 APPPATH\Models\Homemodel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(17): App\Models\Homemodel->getbannerlist()
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+ERROR - 2024-12-09 05:11:14 --> Error connecting to the database: mysqli_sql_exception: Unknown database 'academic_site' in C:\xampp\htdocs\academic_site\system\Database\MySQLi\Connection.php:185
+Stack trace:
+#0 C:\xampp\htdocs\academic_site\system\Database\MySQLi\Connection.php(185): mysqli->real_connect('localhost', 'root', '', 'academic_site', 3306, '', 0)
+#1 C:\xampp\htdocs\academic_site\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\academic_site\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\academic_site\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\academic_site\app\Models\Homemodel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\academic_site\app\Controllers\Home.php(17): App\Models\Homemodel->getbannerlist()
+#6 C:\xampp\htdocs\academic_site\system\CodeIgniter.php(915): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\academic_site\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\academic_site\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\academic_site\index.php(79): CodeIgniter\CodeIgniter->run()
+#10 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Unknown database 'academic_site' in C:\xampp\htdocs\academic_site\system\Database\MySQLi\Connection.php:229
+Stack trace:
+#0 C:\xampp\htdocs\academic_site\system\Database\BaseConnection.php(391): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\academic_site\system\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\academic_site\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\academic_site\app\Models\Homemodel.php(16): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\academic_site\app\Controllers\Home.php(17): App\Models\Homemodel->getbannerlist()
+#5 C:\xampp\htdocs\academic_site\system\CodeIgniter.php(915): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\academic_site\system\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\academic_site\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\academic_site\index.php(79): CodeIgniter\CodeIgniter->run()
+#9 {main}
+CRITICAL - 2024-12-09 05:11:14 --> Unable to connect to the database.
+Main connection [MySQLi]: Unknown database 'academic_site'
+in SYSTEMPATH\Database\BaseConnection.php on line 427.
+ 1 SYSTEMPATH\Database\BaseConnection.php(574): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `tbl_slideshow`
+WHERE `status` = :status:', [...], false)
+ 3 APPPATH\Models\Homemodel.php(16): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(17): App\Models\Homemodel->getbannerlist()
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()

@@ -1,0 +1,128 @@
+ERROR - 2025-05-02 14:06:49 --> mysqli_sql_exception: No database selected in C:\xampp\htdocs\asian_island\system\Database\MySQLi\Connection.php:306
+Stack trace:
+#0 C:\xampp\htdocs\asian_island\system\Database\MySQLi\Connection.php(306): mysqli->query('SELECT `logo`\nF...', 0)
+#1 C:\xampp\htdocs\asian_island\system\Database\BaseConnection.php(692): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `logo`\nF...')
+#2 C:\xampp\htdocs\asian_island\system\Database\BaseConnection.php(606): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `logo`\nF...')
+#3 C:\xampp\htdocs\asian_island\system\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `logo`\nF...', Array, false)
+#4 C:\xampp\htdocs\asian_island\system\Model.php(264): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\asian_island\system\BaseModel.php(662): CodeIgniter\Model->doFirst()
+#6 C:\xampp\htdocs\asian_island\app\Models\CompanyModel.php(16): CodeIgniter\BaseModel->first()
+#7 C:\xampp\htdocs\asian_island\app\Controllers\BaseController.php(57): App\Models\CompanyModel->getCompanyLogo()
+#8 C:\xampp\htdocs\asian_island\system\CodeIgniter.php(888): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+#9 C:\xampp\htdocs\asian_island\system\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+#10 C:\xampp\htdocs\asian_island\system\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\xampp\htdocs\asian_island\index.php(79): CodeIgniter\CodeIgniter->run()
+#12 {main}
+CRITICAL - 2025-05-02 14:06:49 --> No database selected
+in SYSTEMPATH\Database\BaseConnection.php on line 646.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1616): CodeIgniter\Database\BaseConnection->query('SELECT `logo`
+FROM `tbl_companyinfo`
+WHERE `status` = :status:
+ORDER BY `idtbl_companyinfo` DESC
+ LIMIT 1', [...], false)
+ 2 SYSTEMPATH\Model.php(264): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(662): CodeIgniter\Model->doFirst()
+ 4 APPPATH\Models\CompanyModel.php(16): CodeIgniter\BaseModel->first()
+ 5 APPPATH\Controllers\BaseController.php(57): App\Models\CompanyModel->getCompanyLogo()
+ 6 SYSTEMPATH\CodeIgniter.php(888): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+ 7 SYSTEMPATH\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+ 8 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-02 14:14:03 --> Undefined variable $company_logo
+in APPPATH\Views\Include\topnavbar.php on line 4.
+ 1 APPPATH\Views\Include\topnavbar.php(4): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $company_logo', 'C:\\xampp\\htdocs\\asian_island\\app\\Views\\Include\\topnavbar.php', 4)
+ 2 APPPATH\Views\index.php(5): include('C:\\xampp\\htdocs\\asian_island\\app\\Views\\Include\\topnavbar.php')
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\asian_island\\app\\Views\\index.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('index', [], true)
+ 6 APPPATH\Controllers\Home.php(12): view('index')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-02 14:20:40 --> Class "App\Controllers\CompanyInfoModel" not found
+in APPPATH\Controllers\BaseController.php on line 64.
+ 1 SYSTEMPATH\CodeIgniter.php(888): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+ 2 SYSTEMPATH\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-02 14:21:00 --> Class "App\Controllers\CompanyModel" not found
+in APPPATH\Controllers\BaseController.php on line 64.
+ 1 SYSTEMPATH\CodeIgniter.php(888): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+ 2 SYSTEMPATH\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-02 14:21:49 --> Class "App\Controllers\CompanyModel" not found
+in APPPATH\Controllers\BaseController.php on line 65.
+ 1 SYSTEMPATH\CodeIgniter.php(888): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+ 2 SYSTEMPATH\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-02 14:22:02 --> Too few arguments to function view(), 0 passed in C:\xampp\htdocs\asian_island\app\Controllers\BaseController.php on line 69 and at least 1 expected
+in SYSTEMPATH\Common.php on line 1166.
+ 1 APPPATH\Controllers\BaseController.php(69): view()
+ 2 SYSTEMPATH\CodeIgniter.php(888): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+ 3 SYSTEMPATH\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-02 14:23:00 --> Too few arguments to function view(), 0 passed in C:\xampp\htdocs\asian_island\app\Controllers\BaseController.php on line 69 and at least 1 expected
+in SYSTEMPATH\Common.php on line 1166.
+ 1 APPPATH\Controllers\BaseController.php(69): view()
+ 2 SYSTEMPATH\CodeIgniter.php(888): App\Controllers\BaseController->initController(Object(CodeIgniter\HTTP\IncomingRequest), Object(CodeIgniter\HTTP\Response), Object(CodeIgniter\Log\Logger))
+ 3 SYSTEMPATH\CodeIgniter.php(483): CodeIgniter\CodeIgniter->createController()
+ 4 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-02 14:25:50 --> Undefined variable $conn
+in APPPATH\Views\Include\topnavbar.php on line 4.
+ 1 APPPATH\Views\Include\topnavbar.php(4): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $conn', 'C:\\xampp\\htdocs\\asian_island\\app\\Views\\Include\\topnavbar.php', 4)
+ 2 APPPATH\Views\index.php(5): include('C:\\xampp\\htdocs\\asian_island\\app\\Views\\Include\\topnavbar.php')
+ 3 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\asian_island\\app\\Views\\index.php')
+ 4 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('index', [], true)
+ 6 APPPATH\Controllers\Home.php(12): view('index')
+ 7 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-02 14:29:02 --> require_once(../../connection/db.php): Failed to open stream: No such file or directory
+in APPPATH\Views\Include\topnavbar.php on line 4.
+ 1 APPPATH\Views\Include\topnavbar.php(4): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(../../connection/db.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\asian_island\\app\\Views\\Include\\topnavbar.php', 4)
+ 2 APPPATH\Views\Include\topnavbar.php(4): require_once()
+ 3 APPPATH\Views\index.php(5): include('C:\\xampp\\htdocs\\asian_island\\app\\Views\\Include\\topnavbar.php')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\asian_island\\app\\Views\\index.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('index', [], true)
+ 7 APPPATH\Controllers\Home.php(12): view('index')
+ 8 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 9 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-02 14:29:09 --> require_once(../connection/db.php): Failed to open stream: No such file or directory
+in APPPATH\Views\Include\topnavbar.php on line 4.
+ 1 APPPATH\Views\Include\topnavbar.php(4): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require_once(../connection/db.php): Failed to open stream: No such file or directory', 'C:\\xampp\\htdocs\\asian_island\\app\\Views\\Include\\topnavbar.php', 4)
+ 2 APPPATH\Views\Include\topnavbar.php(4): require_once()
+ 3 APPPATH\Views\index.php(5): include('C:\\xampp\\htdocs\\asian_island\\app\\Views\\Include\\topnavbar.php')
+ 4 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\asian_island\\app\\Views\\index.php')
+ 5 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('index', [], true)
+ 7 APPPATH\Controllers\Home.php(12): view('index')
+ 8 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 9 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-02 14:42:56 --> Undefined constant "images"
+in APPPATH\Views\index.php on line 22.
+ 1 SYSTEMPATH\View\View.php(226): include()
+ 2 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1178): CodeIgniter\View\View->render('index', [], true)
+ 4 APPPATH\Controllers\Home.php(12): view('index')
+ 5 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2025-05-02 15:26:06 --> Class "App\Controllers\CompanyInfoModel" not found
+in APPPATH\Controllers\Home.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(915): App\Controllers\Home->index()
+ 2 SYSTEMPATH\CodeIgniter.php(492): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 3 SYSTEMPATH\CodeIgniter.php(353): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 FCPATH\index.php(79): CodeIgniter\CodeIgniter->run()
